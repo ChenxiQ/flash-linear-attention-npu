@@ -1,0 +1,19 @@
+fla/ops/ascendc/kda/chunk_kda_bwd_finalize/op_kernel/arch22/chunk_kda_bwd_finalize_vector.h
+  s_685dda8a6c17b4::t_1b7656f4f8ae36 1196-1204,1452-1460,1484
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.9",
+  "base_commit_sha": "cac379522a02ccf43bc30ad1df716c1ef6cde4cf",
+  "prompts": {},
+  "sessions": {
+    "s_685dda8a6c17b4": {
+      "agent_id": {
+        "tool": "codefuse",
+        "id": "cf8cb0b7-c416-435c-b19e-d25dca2929e4",
+        "model": "codefuse_official_channel/DeepSeek-V4.1-Flash-1017"
+      },
+      "human_author": "Chenxi Qian <qcx02367502@antgroup.com>"
+    }
+  }
+}
